@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+.arena/
+.arena-inspect/
+sandbox/data/
+*.log
+.DS_Store

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Вход в учебный кадастровый портал">
+  <title>Вход — Кадастровый портал</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="meta-row">
+      <div><div class="meta-lbl">Находится в</div><div class="meta-val">г. Краснодар, ул. Зиповская 5, ИМСИТ</div></div>
+      <div><div class="meta-lbl">Период</div><div class="meta-val">Декабрь 2026</div></div>
+      <div><div class="meta-lbl">Назначение</div><div class="meta-val">Обработка кадастровых заявок</div></div>
+      <div><div class="meta-lbl">Режим</div><div class="meta-val">Учебный прототип</div></div>
+    </div>
+    <span class="btn btn-dark">Вход</span>
+  </header>
+  <main>
+    <div class="auth-wrap">
+      <div id="loginCard" class="panel">
+        <h1 class="section-title">Вход в личный кабинет</h1>
+        <div id="loginAlert" aria-live="polite"></div>
+        <form id="loginForm">
+          <div class="field"><label for="loginInput">Логин</label><input id="loginInput" required autocomplete="username" maxlength="64"></div>
+          <div class="field"><label for="passwordInput">Пароль</label><input id="passwordInput" type="password" required autocomplete="current-password" maxlength="128"></div>
+          <div class="checkbox-row">
+            <input id="togglePass" type="checkbox">
+            <label for="togglePass">Показать пароль</label>
+          </div>
+          <div class="button-row">
+            <button type="submit" class="btn btn-dark">Войти</button>
+            <button type="button" id="toRegisterBtn" class="btn">Зарегистрироваться</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="registerCard" class="panel" style="display:none;">
+        <h1 class="section-title">Регистрация заявителя</h1>
+        <div id="registerAlert" aria-live="polite"></div>
+        <form id="registerForm">
+          <div class="field"><label for="regFullName">ФИО заявителя</label><input id="regFullName" required autocomplete="name" maxlength="200"></div>
+          <div class="field"><label for="regPhone">Телефон</label><input id="regPhone" type="tel" required autocomplete="tel" maxlength="32"></div>
+          <div class="field"><label for="regEmail">Электронная почта</label><input id="regEmail" type="email" required autocomplete="email" maxlength="120"></div>
+          <div class="field"><label for="regLogin">Логин</label><input id="regLogin" required autocomplete="username" minlength="3" maxlength="64" pattern="[A-Za-z0-9_.-]+"></div>
+          <div class="field"><label for="regPassword">Пароль</label><input id="regPassword" type="password" minlength="6" maxlength="128" required autocomplete="new-password"></div>
+          <div class="button-row">
+            <button type="submit" class="btn btn-dark">Зарегистрироваться</button>
+            <button type="button" id="toLoginBtn" class="btn">Войти</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <noscript><div class="alert">Для входа и регистрации необходимо включить JavaScript.</div></noscript>
+  </main>
+  <footer>
+    <strong>KADASTR PORTAL</strong>
+    <span>Учебный кадастровый портал &copy; 2026 Колледж ИМСИТ</span>
+    <span>+7 (861) 278-22-70</span>
+  </footer>
+  <script src="/static/common.js"></script>
+  <script src="/static/auth.js"></script>
+</body>
+</html>
