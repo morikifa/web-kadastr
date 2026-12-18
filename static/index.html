@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный портал приема и обработки кадастровых заявок">
+  <title>Кадастровый портал</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="meta-row">
+      <div><div class="meta-lbl">Находится в</div><div class="meta-val">г. Краснодар, ул. Зиповская 5, ИМСИТ</div></div>
+      <div><div class="meta-lbl">Период</div><div class="meta-val">Декабрь 2026</div></div>
+      <div><div class="meta-lbl">Назначение</div><div class="meta-val">Обработка кадастровых заявок</div></div>
+      <div><div class="meta-lbl">Режим</div><div class="meta-val">Учебный прототип</div></div>
+    </div>
+    <div class="nav-wrap">
+      <div id="userBadge" class="user-badge" aria-live="polite"></div>
+      <nav id="navTabs" class="nav-tabs" aria-label="Разделы личного кабинета"></nav>
+    </div>
+  </header>
+  <main>
+    <div id="globalAlert" aria-live="polite"></div>
+    <div id="appRoot"><div class="panel loading-panel">Загрузка личного кабинета…</div></div>
+    <noscript><div class="alert">Для работы портала необходимо включить JavaScript.</div></noscript>
+  </main>
+  <footer>
+    <strong>KADASTR PORTAL</strong>
+    <span>Учебный кадастровый портал &copy; 2026 Колледж ИМСИТ</span>
+    <span>+7 (861) 278-22-70 | +7 (861) 252-01-01</span>
+  </footer>
+  <script src="/static/common.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

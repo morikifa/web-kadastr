@@ -1,0 +1,24 @@
+{
+  "name": "web-kadastr",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Учебная информационная система обработки кадастровых заявок: PHP/MySQL и автономная Node.js-песочница",
+  "main": "sandbox/server.js",
+  "scripts": {
+    "start": "node sandbox/server.js",
+    "dev": "node sandbox/server.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node scripts/check.js",
+    "sandbox:reset": "node sandbox/reset.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "php-parser": "^3.2.5"
+  }
+}

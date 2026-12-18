@@ -1,0 +1,7 @@
+# Keep the three fictional seed documents, ignore runtime uploads.
+*
+!.gitignore
+!.htaccess
+!mezh_plan_23_43_145.txt
+!shema_uchastka_145.png
+!scan_pravo_208.png
